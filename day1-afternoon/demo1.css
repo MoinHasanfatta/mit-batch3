@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    background: darkgrey;
+}
+
+h1{
+    background: darkgreen;
+    color: lightgoldenrodyellow;
+}
+h2{
+    color : red;
+    background: purple;
+}

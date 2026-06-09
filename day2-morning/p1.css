@@ -1,0 +1,30 @@
+body{
+    background: darkcyan;
+    text-align: center;
+}
+h1{
+    background: darkblue;
+    color: blanchedalmond;
+}
+
+button{
+    background: darkgrey;
+    color: rgb(244, 239, 239);
+    width: 100px;
+    border-radius: 20px;
+    transition: 1s;
+    margin-top: 10px;
+}
+
+button:hover{
+    background: darkgreen;
+    color: bisque;
+    cursor: pointer;
+}
+div{
+    height: 200px;
+    background: black;
+    width: 200px;
+    border-radius: 50%;
+    margin: auto;
+}

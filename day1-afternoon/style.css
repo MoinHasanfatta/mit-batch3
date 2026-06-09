@@ -1,0 +1,27 @@
+body{
+    background: red;
+}
+
+h1{
+    background: white;
+    color: darkmagenta;
+    text-align: center;
+}
+
+#a{
+    background: yellow;
+}
+
+.z{
+    text-align: center;
+}
+
+div{
+    background: darkgreen;
+    height: 200px;
+    width: 50%;
+}
+span{
+    background: lightgoldenrodyellow;
+    height: 200px;
+}

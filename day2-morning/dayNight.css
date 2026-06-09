@@ -1,0 +1,16 @@
+body{
+    background: yellow;
+    text-align: center;
+}
+
+button{
+    font-size: 25px;
+    margin-left: 91%;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.night{
+    background: black;
+    color: white;
+}
